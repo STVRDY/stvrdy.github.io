@@ -350,6 +350,23 @@
       "role": "Editor, Filmmaker",
       "year": "2025",
       "description": ""
+    },
+    {
+      "title": "Diseño de portada - Sauce League",
+      "visible": true,
+      "featured": false,
+      "category": "diseno",
+      "format": "vertical",
+      "youtube": "",
+      "cover": "/assets/uploads/1 (16).webp",
+      "video": "",
+      "images": [
+        "/assets/uploads/1 (16).webp"
+      ],
+      "client": "Sauce League",
+      "role": "Editor, fotógrafo",
+      "year": "2025",
+      "description": ""
     }
   ]
 }
