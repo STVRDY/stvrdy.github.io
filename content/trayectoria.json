@@ -60,7 +60,7 @@
     {
       "role": "Fotógrafo Deportivo",
       "company": "Sauce League",
-      "logo": "https://scontent.cdninstagram.com/v/t51.75761-19/505757607_17842901715510683_2213968601603616563_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Nj9Vhyo0jM4Q7kNvwFpaZyK&_nc_oc=Adqz6IvZ9xqg9n8tn6g1BVGRDpFmMCGDFmRB-DeGhnXq7b9KDz8MaVaAJ0sqf81l2N0&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=Jx5WOXRBERfGjxRX8zM2nw&_nc_ss=7b689&oh=00_AQQq6l9sfIKfN19O29UnmsExq9le_PJEUMrWfSu0aTonDQ&oe=6AEEC937",
+      "logo": "/assets/uploads/505757607_17842901715510683_2213968601603616563_n.webp",
       "years": "2025 - 2026",
       "current": false,
       "description": "Cobertura fotográfica de encuentros y actividades de una liga local de baloncesto. Captura de momentos destacados, jugadas, atletas y ambiente deportivo, generando contenido visual para documentar y compartir las actividades de la liga en sus plataformas digitales."
@@ -84,7 +84,7 @@
     {
       "role": "Fotógrafo/Videógrafo freelance",
       "company": "UNAGUI",
-      "logo": "https://scontent.cdninstagram.com/v/t51.82787-19/799388080_18119082101489678_7105659547586274713_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GLCxpS8OwFCMNV9AAJklvgy2X5xibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45MDAuQzMifQ%3D%3D&_nc_ohc=qBt-cb4CghwQ7kNvwG2n5b6&_nc_oc=Adp9ZdV0pmWMI_1hbesJuTkicjjmdyAcljRSJTA3IarLYh_NiQMIsWSAVIUJwtG6tTY&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=G7t9avNtckgPkwVmtJioPg&_nc_ss=7b689&oh=00_AQRm9jJWdVZ5lraz0YGew3ATHr5kR8wAOef723kOnrOraQ&oe=6AEFC88E",
+      "logo": "/assets/uploads/images.webp",
       "years": "Sep. 2026 - Actualidad",
       "current": true,
       "description": "Producción de contenido audiovisual para el restaurante, incluyendo fotografía gastronómica, fotografía de instalaciones y retratos del chef. Creación de material visual para su presencia digital y producción de contenido en video para redes sociales."
@@ -101,8 +101,8 @@
       "role": "Editor de video | Contratista independiente",
       "company": "Wings Store",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0rMM7WrbG4NA8Kgb1UKoWpJK7EJXRInkOfidMRl95yEFqMfTpF2shAqeE&s=10",
-      "years": "Ago. 2026 - Actualidad",
-      "current": true,
+      "years": "Ago. 2026 - Dec 2026",
+      "current": false,
       "description": "Edición y producción de contenido audiovisual para redes sociales, incluyendo Reels, anuncios publicitarios, promociones y campañas digitales. Desarrollo de grillas de contenido y piezas audiovisuales diseñadas para captar la atención y generar interacción.\n\nTambién he participado en proyectos especiales de animación y gráficos en movimiento para espacios publicitarios y stands de eventos, incluyendo Gamergy."
     }
   ]
