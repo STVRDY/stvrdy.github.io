@@ -623,7 +623,7 @@
       "visible": true,
       "featured": false,
       "category": "video",
-      "format": "vertical",
+      "format": "horizontal",
       "youtube": "https://www.youtube.com/watch?v=3I0lD7iLTcI&feature=youtu.be",
       "cover": "/assets/uploads/Screenshot 2026-12-20 153231.webp",
       "video": "",
