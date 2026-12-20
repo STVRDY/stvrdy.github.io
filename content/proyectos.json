@@ -367,6 +367,63 @@
       "role": "Editor, fotógrafo",
       "year": "2025",
       "description": ""
+    },
+    {
+      "title": "Sesión #1 Fotografía - Unagui",
+      "visible": true,
+      "featured": true,
+      "category": "foto",
+      "format": "vertical",
+      "youtube": "",
+      "cover": "/assets/uploads/Unagui (11 of 11).webp",
+      "video": "",
+      "images": [
+        "/assets/uploads/Unagui (1 of 1).webp",
+        "/assets/uploads/Unagui (1 of 11).webp",
+        "/assets/uploads/Unagui (2 of 11).webp",
+        "/assets/uploads/Unagui (3 of 11).webp",
+        "/assets/uploads/Unagui (4 of 11).webp",
+        "/assets/uploads/Unagui (5 of 11).webp",
+        "/assets/uploads/Unagui (6 of 11).webp",
+        "/assets/uploads/Unagui (7 of 11).webp",
+        "/assets/uploads/Unagui (8 of 11).webp",
+        "/assets/uploads/Unagui (9 of 11).webp",
+        "/assets/uploads/Unagui (10 of 11).webp",
+        "/assets/uploads/Unagui (11 of 11).webp"
+      ],
+      "client": "Unagui",
+      "role": "Fotografó - Color",
+      "year": "2026",
+      "description": ""
+    },
+    {
+      "title": "Sesión #2 Fotografía - Unagui",
+      "visible": true,
+      "featured": true,
+      "category": "foto",
+      "format": "vertical",
+      "youtube": "",
+      "cover": "/assets/uploads/UNAGUI - S2 (15 of 16).webp",
+      "video": "",
+      "images": [
+        "/assets/uploads/UNAGUI - S2 (1 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (2 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (3 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (4 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (5 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (7 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (8 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (10 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (12 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (13 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (14 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (15 of 16).webp",
+        "/assets/uploads/UNAGUI - S2 (16 of 16).webp"
+      ],
+      "client": "Unagui",
+      "role": "Fotografó - Color",
+      "year": "2025",
+      "description": ""
     }
   ]
 }
